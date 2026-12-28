@@ -1,0 +1,9 @@
+build/
+jdk/
+sdk/
+*.tar.gz
+*.zip
+*.keystore
+*.apk
+*.idsig
+MainActivity-v1.java.bak
